@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2025-12-05T14:20:41.018573Z",
+    "product_id": "SKU-300",
+    "product_name": "SKU-300",
+    "old_quantity": 28.0,
+    "new_quantity": 23.0,
+    "change_amount": -5.0
+  },
+  {
+    "timestamp": "2025-12-05T14:24:56.447725Z",
+    "product_id": "SKU-300",
+    "product_name": "SKU-300",
+    "old_quantity": 23.0,
+    "new_quantity": 28.0,
+    "change_amount": 5.0
+  },
+  {
+    "timestamp": "2025-12-05T14:28:16.987807Z",
+    "product_id": "SKU-200",
+    "product_name": "SKU-200",
+    "old_quantity": 6.0,
+    "new_quantity": 11.0,
+    "change_amount": 5.0
+  },
+  {
+    "timestamp": "2025-12-05T14:29:20.898788Z",
+    "product_id": "SKU-200",
+    "product_name": "SKU-200",
+    "old_quantity": 11.0,
+    "new_quantity": 6.0,
+    "change_amount": -5.0
+  },
+  {
+    "timestamp": "2025-12-05T14:30:28.928356Z",
+    "product_id": "SKU-100",
+    "product_name": "SKU-100",
+    "old_quantity": 2.0,
+    "new_quantity": 14.0,
+    "change_amount": 12.0
+  },
+  {
+    "timestamp": "2025-12-05T14:32:00.934457Z",
+    "product_id": "SKU-100",
+    "product_name": "monitor",
+    "old_quantity": 14.0,
+    "new_quantity": 26.0,
+    "change_amount": 12.0
+  },
+  {
+    "timestamp": "2025-12-05T14:34:00.979102Z",
+    "product_id": "SKU-300",
+    "product_name": "SKU-300",
+    "old_quantity": 28.0,
+    "new_quantity": 32.0,
+    "change_amount": 4.0
+  },
+  {
+    "timestamp": "2025-12-05T22:38:55.581926Z",
+    "product_id": "SKU-100",
+    "product_name": "SKU-100",
+    "old_quantity": 26.0,
+    "new_quantity": 31.0,
+    "change_amount": 5.0
+  }
+]
